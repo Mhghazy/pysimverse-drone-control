@@ -1,0 +1,2 @@
+[tool.pyright]
+exclude = ["d:\\__pyrefly_virtual__\\**"]
